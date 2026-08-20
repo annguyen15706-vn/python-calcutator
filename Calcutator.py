@@ -15,6 +15,8 @@ def divide(a, b):
         return "Không thể chia cho 0"
     return a / b
 
+def power(a, b):
+    return a ** b
 
 print("=== MÁY TÍNH PYTHON ===")
 
@@ -25,3 +27,4 @@ print("Tổng:", add(a, b))
 print("Hiệu:", subtract(a, b))
 print("Tích:", multiply(a, b))
 print("Thương:", divide(a, b))
+print("Lũy thừa:", power(a, b))
